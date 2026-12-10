@@ -131,7 +131,7 @@
       '<footer class="site-footer">' +
       '<p class="verse">Brothers and sisters, if someone is caught in a sin, you who live by the Spirit should restore that person gently. Galatians 6:1</p>' +
       "<p>「弟兄們，若有人偶然被過犯所勝，你們屬靈的人就當用溫柔的心把他挽回過來。」加拉太書 6:1</p>" +
-      '<p style="margin-top:1rem;padding-top:1rem;border-top:1px solid #e5e7eb;font-size:0.78rem">本單元是福音派地方教會的教學手冊，不是天主教教會法，也不是任何堂會的內部章程。涉及刑事罪行必須向民事當局報案；教會紀律不能代替報案。</p>' +
+      '<p style="margin-top:1rem;padding-top:1rem;border-top:1px solid #e5e7eb;font-size:0.78rem">本手冊是為福音派地方教會預備的教學材料，並非任何教會的內部章程。涉及刑事罪行的事件，必須向警方或有關當局報告；教會紀律不能代替報案。</p>' +
       "</footer>"
     );
   }
@@ -161,22 +161,22 @@
       esc(cat.verse.ref) +
       "</cite></blockquote>" +
       '<div class="dsc-hero-stats">' +
-      "<div><strong>10</strong><span>課長老手冊</span></div>" +
+      "<div><strong>10</strong><span>課</span></div>" +
       "<div><strong>8</strong><span>段核心經文</span></div>" +
       "<div><strong>4</strong><span>個紀律目的</span></div>" +
       "</div></div></section>" +
       '<main><div class="dsc-wrap">' +
-      '<div class="dsc-banner" role="note"><strong>先說清楚：</strong>本教材幫助長老與會友按聖經思想紀律。它不是收集個資的表格系統，也不能代替律師、社工、醫生或警方。家暴、性侵犯與其他刑事罪行，必須先保護人、並向民事當局報案。</div>' +
+      '<div class="dsc-banner" role="note"><strong>請先留意：</strong>本教材幫助長老和會友按聖經思想教會紀律。它不是收集個人資料的系統，也不能代替律師、社工、醫生或警方。遇到家暴、性侵犯或其他刑事罪行，必須先保護受害者，並向警方報案。</div>' +
       '<section class="dsc-intro">' +
       '<div><div class="site-rule"></div>' +
-      " <h2>紀律是愛的形狀</h2>" +
-      "<p>地方教會若只有講台而沒有牧養界線，愛會變成放任；若只有規條而沒有福音，紀律會變成轄制。新約把挽回寫進身體的生活裡：基督是頭，教會是身體，聖經是最後權威，長老與會眾一同看守這份聖潔。</p>" +
-      "<p>本單元按十課展開：先問為何、再立聖經、再講精神與程序，然後處理範圍、主餐與會籍、特殊個案、復和，以及錯謬與教學模板。請慢讀，並帶回禱告與長老會議，而不是當成對付人的武器。</p>" +
+      " <h2>紀律是出於愛</h2>" +
+      "<p>教會若只有講道而沒有牧養的界限，愛很容易變成放任；若只有規條而沒有福音，紀律又會變成轄制。新約把挽回跌倒的人，放在教會彼此相愛的生活之中：基督是頭，教會是身體，聖經是最終的準則，長老和會眾一同守護教會的聖潔。</p>" +
+      "<p>全手冊共十課：先問為甚麼需要紀律，再看聖經的根據、紀律的精神和程序，然後談範圍、主餐與會籍、特殊個案、挽回與復和，最後是常見問題和範本。請慢慢閱讀，帶著禱告在長老會中討論，千萬不要把它當作對付人的武器。</p>" +
       "</div>" +
       '<aside class="dsc-panel"><ol>' +
-      '<li><span class="dsc-num">01</span><div><strong class="serif">聖經作裁判</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">人情、票數、家族與面子，都不能高過太18與林前5。程序服事經文，不是相反。</p></div></li>' +
-      '<li><span class="dsc-num">02</span><div><strong class="serif">挽回作目標</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">得著弟兄是主所愛的結局。除名是不悔改時的最後一步；悔改就要快快復和。</p></div></li>' +
-      '<li><span class="dsc-num">03</span><div><strong class="serif">保護作責任</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">不可用「饒恕」封住受害者的口。羊群的安全、見證的清潔，與那人的靈魂，要一齊看顧。</p></div></li>' +
+      '<li><span class="dsc-num">01</span><div><strong class="serif">以聖經為準則</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">人情、票數、家族和面子，都不能凌駕於聖經之上。程序是為實行聖經的教導而設的。</p></div></li>' +
+      '<li><span class="dsc-num">02</span><div><strong class="serif">以挽回為目標</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">主所喜悅的，是得回那位弟兄姊妹。除名是對方始終不肯悔改時的最後一步；他一悔改，就要盡快與他復和。</p></div></li>' +
+      '<li><span class="dsc-num">03</span><div><strong class="serif">保護是我們的責任</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">不可用「要饒恕」來叫受害者噤聲。羊群的安全、教會的見證和那人的靈魂，都要一同看顧。</p></div></li>' +
       "</ol></aside></section>" +
       '<section class="dsc-section-head"><div class="site-eyebrow" style="color:#8a6d28">Four aims</div><h2>四個目的</h2></section>' +
       '<div class="dsc-aims">' +
@@ -198,7 +198,7 @@
         ? '<a class="dsc-featured" href="#/chapter/' +
           esc(featured.id) +
           '">' +
-          '<div class="dsc-featured-media"><strong>私下勸勉 → 一兩個人 → 告訴教會 → 看他像外邦人稅吏</strong></div>' +
+          '<div class="dsc-featured-media"><strong>私下勸勉 → 帶一兩個人同去 → 告訴教會 → 看他像外邦人和稅吏</strong></div>' +
           '<div class="dsc-featured-body">' +
           '<div class="site-eyebrow" style="color:#8a6d28">Handbook core</div>' +
           "<h2>" +
@@ -210,14 +210,14 @@
           "<p>" +
           esc(featured.blurb) +
           "</p>" +
-          "<p>這是長老會議最常用的一課：怎樣走、怎樣記、怎樣保密、何時召開會友大會。請先把太18讀熟，再打開程序。</p>" +
+          "<p>這是長老會最常參考的一課：每一步怎樣進行、怎樣記錄、怎樣保密、何時召開會友大會。請先熟讀馬太福音十八章，再看程序。</p>" +
           '<span class="site-cta">進入程序手冊 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>' +
           "</div></a>"
         : "") +
       '<section class="dsc-section-head" id="lessons">' +
       '<div class="site-eyebrow" style="color:#8a6d28">Ten lessons</div>' +
       " <h2>十課目錄</h2>" +
-      '<p style="color:var(--muted);max-width:40rem;line-height:1.7">每課含學習目標、詳細講解、重點、金句、牧養應用與常見錯誤。已讀過的課會留下記號。</p></section>' +
+      '<p style="color:var(--muted);max-width:40rem;line-height:1.7">每課都有學習目標、講解、重點、金句、牧養應用和常見錯誤。讀過的課會留下記號。</p></section>' +
       '<div class="dsc-grid">' +
       chs
         .map(function (c) {
@@ -356,7 +356,7 @@
           '"><h3>' +
           esc(sec.title || "教學模板") +
           "</h3><p>" +
-          rich(sec.intro || "此為教學大綱，請自行抄寫到教會內部保密紀錄。請勿在此頁填寫真實姓名、電話或案情。") +
+          rich(sec.intro || "這是教學用的大綱，請另行抄寫到教會內部的保密記錄中。請不要在此頁填寫真實姓名、電話或案情。") +
           "</p><ul class=\"dsc-fields\">" +
           (sec.fields || [])
             .map(function (f) {
@@ -477,7 +477,7 @@
       '<p style="color:var(--muted)">關鍵字：' +
       esc(q) +
       "</p>" +
-      '<p class="dsc-loading">正在翻查各課…</p></div></main>';
+      '<p class="dsc-loading">正在搜尋各課…</p></div></main>';
 
     loadAllLessons().then(function () {
       const hits = searchAll(q);
@@ -486,7 +486,7 @@
       const last = box.querySelector(".dsc-loading");
       if (last) last.remove();
       if (!hits.length) {
-        box.insertAdjacentHTML("beforeend", '<p class="dsc-empty">沒有符合的課次。試試「太18」「主餐」「家暴」「復和」或「會友大會」。</p>');
+        box.insertAdjacentHTML("beforeend", '<p class="dsc-empty">沒有符合的課次。試試「太18」、「主餐」、「家暴」、「復和」或「會友大會」。</p>');
         return;
       }
       box.insertAdjacentHTML(
@@ -524,7 +524,7 @@
         renderHub();
         return;
       }
-      root.innerHTML = '<main><div class="dsc-wrap"><p class="dsc-loading">正在展開這一課…</p></div></main>';
+      root.innerHTML = '<main><div class="dsc-wrap"><p class="dsc-loading">正在載入這一課…</p></div></main>';
       loadLesson(r.id)
         .then(function (lesson) {
           renderLesson(meta, lesson, r.section);

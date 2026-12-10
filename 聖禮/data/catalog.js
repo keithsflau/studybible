@@ -6,7 +6,7 @@ window.SACRAMENTS_CATALOG = {
   title: "聖禮",
   titleEn: "Sacraments & Ordinances",
   lead:
-    "這是一門福音派聖禮課，不是羅馬天主教的七聖事體系，也不是把餅杯與水禮貶成可有可無的節目。聖禮是基督所設立、有可見記號、與上帝應許相連的蒙恩管道（means of grace）。效力在乎聖靈與信心，不在乎禮文魔術。",
+    "洗禮和聖餐是主耶穌親自吩咐教會遵守的。這一課從聖經出發，認識這兩個禮的意義、教會歷代的理解和牧養上的實踐。福音派弟兄姊妹當中，有人視聖禮為堅固信心的蒙恩管道，也有人視之為主所命令的紀念與宣告；我們會把兩種看法並列，讓你按聖經自己查考。",
   verse: {
     zh: "所以，你們要去，使萬民作我的門徒，奉父、子、聖靈的名給他們施洗。凡我所吩咐你們的，都教訓他們遵守，我就常與你們同在，直到世界的末了。",
     ref: "馬太福音 28:19–20"
@@ -17,16 +17,16 @@ window.SACRAMENTS_CATALOG = {
     credit: "Leonardo da Vinci, The Last Supper (public domain)"
   },
   stance:
-    "本教室的認信位置：聖經作裁判；基督一次獻上的十架為中心；聖靈與信心為聖禮效力；教會為施行的家。歷史更正教通常認信兩大聖禮：洗禮與聖餐（Baptism and the Lord’s Supper）。婚姻、按立、嬰兒奉獻等是重要教會禮儀與牧養實踐，但不與基督親自設立的兩聖禮等同——除非某傳統如此認信，本課會標明。",
+    "聖經是神所默示、無誤的話語，是一切爭議最終的裁判；基督在十字架上一次永遠的獻祭是救恩的中心；人得救本乎恩，也因著信，不在乎任何儀式。更正教一般承認兩個聖禮：洗禮與聖餐（Baptism and the Lord’s Supper）。婚禮、按立、嬰孩奉獻等是寶貴的教會禮儀，但不與主親自設立的兩個聖禮同等。",
   chapters: [
     {
       id: "intro",
       no: "01",
-      title: "導論：什麼是聖禮？",
+      title: "導論：甚麼是聖禮？",
       titleEn: "What Is a Sacrament?",
-      era: "記號、應許與可見的道",
+      era: "記號、應許與看得見的道",
       blurb:
-        "聖禮（sacramentum）、禮儀（ordinance）、蒙恩管道（means of grace）：記號與實體、應許與信心、可見的道如何與講道同行。拒絕 ex opere operato，也拒絕空符號。",
+        "聖禮、聖禮命令、蒙恩管道三個名稱各自想強調甚麼？記號與它所指向的屬靈事實有甚麼關係？聖禮又怎樣與講道同行？本章也介紹福音派兩種主要的聖禮觀。",
       keywords: "聖禮 sacramentum ordinance 蒙恩管道 可見的道 visible Word 記號 應許 信心 兩大聖禮",
       tone: "linear-gradient(135deg,#1b2436,#6b3a2a)",
       image:
@@ -39,7 +39,7 @@ window.SACRAMENTS_CATALOG = {
       titleEn: "Biblical Theology of the Signs",
       era: "從預表到基督的設立",
       blurb:
-        "割禮、逾越節、洪水與紅海、嗎哪與磐石：舊約預表怎樣指向基督。主親自設立洗禮與聖餐，使徒教會怎樣實踐。",
+        "割禮、逾越節、挪亞的洪水、過紅海、嗎哪和磐石，這些舊約的事件怎樣預表基督？主耶穌怎樣設立洗禮和聖餐，使徒時代的教會又怎樣遵行？",
       keywords: "割禮 逾越節 預表 嗎哪 磐石 馬太28 林前10 林前11 使徒行傳",
       tone: "linear-gradient(135deg,#1e3a4c,#3d6b4f)",
       image:
@@ -52,7 +52,7 @@ window.SACRAMENTS_CATALOG = {
       titleEn: "A Historical Pilgrimage",
       era: "早期教會至當代福音派",
       blurb:
-        "從使徒後期、奧古斯丁、中世紀對記號的誤用，到宗教改革辯論、清教徒與浸信、衛斯理，以及今日的隨意、稀少、表演化或禮儀主義。",
+        "從早期教父、奧古斯丁和中世紀教會，到宗教改革時期的爭論，再到清教徒、浸信會和衛斯理，一路看教會怎樣理解聖禮，也看看今天教會面對的挑戰。",
       keywords: "奧古斯丁 中世紀 七聖事 宗教改革 路德 加爾文 慈運理 清教徒 衛斯理",
       tone: "linear-gradient(135deg,#3f2a1a,#8a5a2b)",
       image:
@@ -65,7 +65,7 @@ window.SACRAMENTS_CATALOG = {
       titleEn: "Holy Baptism",
       era: "歸入基督的死與復活",
       blurb:
-        "意義、模式（浸／澆／灑）、物件（信而受洗與嬰兒洗的院內辯論）、三一公式、一次洗禮、重洗與會籍。經文必須兩邊都讀。",
+        "洗禮的意義是甚麼？應該浸水還是點水？只為信主的人施洗，還是也為信徒的孩子施洗？本章把相關經文和兩方的理據都擺出來，也談到奉三一神的名施洗、重洗和會籍等問題。",
       keywords: "洗禮 浸禮 嬰兒洗 信而受洗 羅馬書6 歌羅西書2 彼得前書3 太28 重洗",
       tone: "linear-gradient(135deg,#12344d,#2b6cb0)",
       image:
@@ -76,9 +76,9 @@ window.SACRAMENTS_CATALOG = {
       no: "05",
       title: "聖餐專章",
       titleEn: "The Lord’s Supper",
-      era: "記念、交通、盼望",
+      era: "記念、相交、盼望",
       blurb:
-        "設立經文、過去十架／現在聯合／將來筵席、餅杯、頻率、林前11的聖潔與勸誡、兒童領餐、圍欄與公開／封閉聖餐。",
+        "主怎樣設立聖餐？聖餐叫我們回望十字架、此刻與主相交、又仰望將來的筵席。本章也談到餅和杯、守聖餐的次數、林前十一章的自省、兒童領餐，以及誰可以領餐的問題。",
       keywords: "聖餐 主餐 擘餅 eucharist 林前11 配得 省察 屬靈同在 變質說",
       tone: "linear-gradient(135deg,#4c1d12,#b45309)",
       image:
@@ -91,7 +91,7 @@ window.SACRAMENTS_CATALOG = {
       titleEn: "Comparative Sacramental Theology",
       era: "天主教、東正教與更正教各家",
       blurb:
-        "天主教七聖事、東正教、信義宗真實臨在、改革宗屬靈同在、浸信記念、五旬宗經驗。對照表公正陳述，並給福音派判斷。",
+        "天主教、東正教、信義宗、改革宗、浸信會和五旬宗，各自怎樣理解聖禮？本章盡量公平地陳述各家看法，再按聖經加以分辨。",
       keywords: "七聖事 東正教 信義宗 改革宗 浸信 五旬宗 變質 同質 記念",
       tone: "linear-gradient(135deg,#1e293b,#4a5568)",
       image:
@@ -104,7 +104,7 @@ window.SACRAMENTS_CATALOG = {
       titleEn: "Pastoral Administration",
       era: "怎樣主持、怎樣設界限",
       blurb:
-        "如何主持洗禮與聖餐、裝備執事同工、教會秩序、對未信與未受洗者的邀請與界限，以及常見錯謬問答。其他禮儀按牧養實踐教導。",
+        "怎樣主持洗禮和聖餐？怎樣裝備執事同工？對未信主或未受洗的朋友，該怎樣既溫和邀請、又持守界限？本章也解答一些常見的疑問，並談到其他教會禮儀。",
       keywords: "主持 執事 圍欄 未受洗 嬰兒奉獻 堅振 婚姻 按立 抹油 洗腳",
       tone: "linear-gradient(135deg,#14532d,#0f766e)",
       image:
@@ -115,9 +115,9 @@ window.SACRAMENTS_CATALOG = {
       no: "08",
       title: "禮文與金句",
       titleEn: "Liturgical Outlines & Memory Verses",
-      era: "可在堂會使用的福音派大綱",
+      era: "可在教會使用的禮文大綱",
       blurb:
-        "關鍵經文金句，加上簡短可用的福音派洗禮、聖餐與嬰兒奉獻禮文大綱。不是整本受版權保護的禮文書，乃是可改編的骨架。",
+        "精選與洗禮、聖餐有關的經文，並附上簡單的洗禮、聖餐和嬰孩奉獻禮文大綱，各教會可按自己的情況修改使用。",
       keywords: "禮文 金句 洗禮詞 聖餐詞 阿們 奉獻禮 記念詞",
       tone: "linear-gradient(135deg,#3b1f2a,#7c2d12)",
       image:

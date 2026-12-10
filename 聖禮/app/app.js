@@ -100,7 +100,7 @@
       '<footer class="site-footer">' +
       '<p class="verse">For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes. 1 Corinthians 11:26</p>' +
       "<p>「你們每逢吃這餅，喝這杯，是表明主的死，直等到他來。」哥林多前書 11:26</p>" +
-      '<p style="margin-top:1rem;padding-top:1rem;border-top:1px solid #e5e7eb;font-size:0.78rem">本課以福音派、改革宗傾向的教室聲音授課，並公平陳述浸信、信義宗與其他傳統。經文採用和合本。插圖多取自 Wikimedia Commons，僅作教學連線。</p>' +
+      '<p style="margin-top:1rem;padding-top:1rem;border-top:1px solid #e5e7eb;font-size:0.78rem">本課站在基要福音派的立場，並列改革宗與浸信會對聖禮的不同理解，也公平介紹信義宗和其他傳統。經文採用和合本。插圖多取自 Wikimedia Commons，僅供教學之用。</p>' +
       "</footer>"
     );
   };
@@ -139,7 +139,7 @@
       esc(c.blurb) +
       "</p>" +
       '<span class="site-cta">進入此講 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>' +
-      (isRead(c.id) ? '<span class="sac-read">已修讀</span>' : "") +
+      (isRead(c.id) ? '<span class="sac-read">已讀</span>' : "") +
       "</div></a>"
     );
   };
@@ -178,26 +178,26 @@
       esc(cat.verse.ref) +
       "</cite></blockquote>" +
       '<div class="sac-hero-stats">' +
-      "<div><strong>2</strong><span>大聖禮：洗禮與聖餐</span></div>" +
-      "<div><strong>8</strong><span>講課堂課文</span></div>" +
+      "<div><strong>2</strong><span>個聖禮：洗禮與聖餐</span></div>" +
+      "<div><strong>8</strong><span>講課文</span></div>" +
       "<div><strong>" +
       readCount +
-      "</strong><span>講已修讀</span></div>" +
+      "</strong><span>講已讀</span></div>" +
       "</div></div></section>" +
       '<main><div class="sac-wrap">' +
-      '<aside class="sac-stance" aria-label="本課認信位置"><h2>教授開場：這不是七聖事，也不是空桌子</h2><p>' +
+      '<aside class="sac-stance" aria-label="本課認信位置"><h2>本課的立場</h2><p>' +
       esc(cat.stance) +
       "</p></aside>" +
       '<section class="sac-intro">' +
       '<div><div class="site-rule"></div>' +
       " <h2>怎樣上這門課</h2>" +
-      "<p>先讀經，再聽歷史與認信。聖禮不能代替福音，卻把福音放進水、餅與杯裡，叫信心有可抓住的應許。本課用教室的速度走八講：定義、聖經神學、歷史、洗禮、聖餐、比較、牧養、禮文。</p>" +
-      "<p>浸信與改革宗／信義宗在嬰兒洗上的辯論，本課不會藏起來。慈運理的記念、加爾文的屬靈同在、路德的真實臨在，也會公正陳述，然後給出負責的福音派、改革宗傾向判斷。攻擊路德宗弟兄不是本課的功課。</p>" +
+      "<p>先讀聖經，再看歷史和各教會的信仰告白。聖禮不能代替福音，卻用水、餅和杯把福音擺在我們眼前。全課共八講：導論、聖經神學、歷史、洗禮、聖餐、比較神學、牧養實踐和禮文。</p>" +
+      "<p>信徒受洗與嬰孩受洗的分歧，本課會坦然擺出來；慈運理的紀念說、加爾文的屬靈同在說和路德的真實臨在說，也會盡量公平地介紹。在福音派內部有不同理解的地方，我們把兩方的經文和理據並列，請你按聖經自己查考。</p>" +
       "</div>" +
       '<aside class="sac-panel"><ol>' +
-      '<li><span class="sac-num">01</span><div><strong class="serif">聖經作裁判</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">奧古斯丁、路德、加爾文、浸信認信都要站在聖經面前。有造就就領受，有偏差就分辨。</p></div></li>' +
-      '<li><span class="sac-num">02</span><div><strong class="serif">兩極都拒絕</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">禮文本身不自動救人（反對 ex opere operato）。聖禮也不只是提醒板：它們見證、印證、堅固福音。</p></div></li>' +
-      '<li><span class="sac-num">03</span><div><strong class="serif">帶回教會</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">讀完一講，問自己的堂會：洗禮與聖餐是蒙恩管道，還是節目空檔？未信者聽見的是邀請，還是廉價入場券？</p></div></li>' +
+      '<li><span class="sac-num">01</span><div><strong class="serif">聖經是最終的權威</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">奧古斯丁、路德、加爾文和浸信會的信條，都要放在聖經面前檢驗。合乎聖經的，我們樂意領受；偏離聖經的，我們要分辨。</p></div></li>' +
+      '<li><span class="sac-num">02</span><div><strong class="serif">得救在乎信心，不在乎儀式</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">儀式本身不能救人；但洗禮和聖餐是主親自吩咐的，我們當存敬畏和感恩的心遵守。</p></div></li>' +
+      '<li><span class="sac-num">03</span><div><strong class="serif">帶回教會生活</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">每讀完一講，不妨想一想：我們的教會怎樣施行洗禮和聖餐？未信的朋友從中聽見的，是福音清楚的邀請嗎？</p></div></li>' +
       "</ol></aside></section>" +
       '<section class="sac-section-head" id="chapters">' +
       '<div class="site-eyebrow" style="color:#8a6d28">Eight lectures</div>' +
@@ -208,14 +208,14 @@
           "」：找到 " +
           list.length +
           " 講。</p>"
-        : '<p style="color:var(--muted);max-width:42rem;line-height:1.7">建議按序修讀。也可先進入洗禮或聖餐專章，再回頭補導論與歷史。已修讀的篇章會留下記號。</p>') +
+        : '<p style="color:var(--muted);max-width:42rem;line-height:1.7">建議按次序閱讀，也可以先讀洗禮或聖餐專章，再回頭讀導論和歷史。讀過的篇章會留下記號。</p>') +
       "</section>" +
       '<div class="sac-grid">' +
       list.map(chapterCard).join("") +
       "</div>" +
       '<p class="sac-empty' +
       (list.length ? "" : " is-on") +
-      '">沒有符合的篇章。試試「洗禮」「聖餐」「嬰兒洗」「林前11」或「七聖事」。</p>' +
+      '">沒有符合的篇章。試試「洗禮」、「聖餐」、「嬰孩洗禮」、「林前11」或「七聖事」。</p>' +
       "</div></main>" +
       footer();
 
@@ -338,7 +338,7 @@
         { id: "highlights", heading: "本講重點" },
         { id: "verses", heading: "金句" },
         { id: "pastoral", heading: "牧養應用" },
-        { id: "mistakes", heading: "常見錯謬" }
+        { id: "mistakes", heading: "常見誤解" }
       ]);
 
     const goals =
@@ -351,7 +351,7 @@
       "</ul></section>";
 
     const voice = L.voice
-      ? '<p class="sac-voice"><strong>教授提要。</strong> ' + rich(L.voice) + "</p>"
+      ? '<p class="sac-voice"><strong>開始之前。</strong> ' + rich(L.voice) + "</p>"
       : "";
 
     const highlights =
@@ -378,7 +378,7 @@
       "</section>";
 
     const mistakes =
-      '<section class="sac-mistakes" id="mistakes"><h2>常見錯謬</h2><dl>' +
+      '<section class="sac-mistakes" id="mistakes"><h2>常見誤解</h2><dl>' +
       (L.mistakes || [])
         .map(function (m) {
           return "<div><dt>" + rich(m.title) + "</dt><dd>" + rich(m.body) + "</dd></div>";
@@ -457,7 +457,7 @@
       }
       document.title = meta.title + "｜聖禮";
       root.innerHTML =
-        '<main><div class="sac-wrap"><p class="sac-loading">正在展開第 ' +
+        '<main><div class="sac-wrap"><p class="sac-loading">正在載入第 ' +
         esc(meta.no) +
         " 講…</p></div></main>";
       loadLesson(meta.id)

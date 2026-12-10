@@ -113,7 +113,7 @@
       '<footer class="site-footer">' +
       '<p class="verse">Bear one another’s burdens, and so fulfill the law of Christ. Galatians 6:2</p>' +
       "<p>「你們各人的重擔要互相擔當，如此，就完全了基督的律法。」加拉太書 6:2</p>" +
-      '<p style="margin-top:1rem;padding-top:1rem;border-top:1px solid #e5e7eb;font-size:0.78rem">本課以福音派神學院基督教輔導學教授的教室聲音授課。經文採用和合本。本網站是教學，不是緊急熱線，也不是診療或法律諮詢。插圖取自公開領域作品，僅作教學連線。</p>' +
+      '<p style="margin-top:1rem;padding-top:1rem;border-top:1px solid #e5e7eb;font-size:0.78rem">本課程由一位基督教輔導員的角度，陪伴弟兄姊妹學習以聖經關顧人。經文採用和合本。本網站是教學材料，並非緊急熱線，也不提供診斷、治療或法律意見。插圖取自公共領域作品，僅供教學之用。</p>' +
       "</footer>"
     );
   };
@@ -160,7 +160,7 @@
       esc(c.blurb) +
       "</p>" +
       '<span class="site-cta">進入此講 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>' +
-      (isRead(c.id) ? '<span class="csl-read">已修讀</span>' : "") +
+      (isRead(c.id) ? '<span class="csl-read">已讀</span>' : "") +
       "</div></a>"
     );
   };
@@ -221,27 +221,27 @@
       esc(cat.verse.ref) +
       "</cite></blockquote>" +
       '<div class="csl-hero-stats">' +
-      "<div><strong>19</strong><span>講課堂課文</span></div>" +
+      "<div><strong>19</strong><span>講課文</span></div>" +
       "<div><strong>10</strong><span>個核心課題</span></div>" +
       "<div><strong>" +
       readCount +
-      "</strong><span>講已修讀</span></div>" +
+      "</strong><span>講已讀</span></div>" +
       "</div></div></section>" +
       '<main><div class="csl-wrap">' +
-      '<aside class="csl-stance" aria-label="本課認信位置"><h2>教授開場：輔導服事福音，不代替福音</h2><p>' +
+      '<aside class="csl-stance" aria-label="本課認信位置"><h2>寫在開始之前：輔導是為福音服務的</h2><p>' +
       esc(cat.stance) +
       "</p>" +
-      '<div class="csl-limits"><h3>使用界限</h3><p>若你或身邊的人正面對自殺、家暴、性侵犯或急性精神症狀，請立刻聯絡當地緊急服務（香港可打 999）或前往急症室。本課程是神學與牧養教學，不是即時援助、不是診斷、不是處方。</p></div></aside>' +
+      '<div class="csl-limits"><h3>使用界限</h3><p>如果你或身邊的人此刻正面對自殺的念頭、家暴、性侵犯或急性的精神症狀，請先照顧安全：立刻聯絡當地緊急服務（香港可致電 999），或前往急症室。這個課程是神學和牧養的學習材料，不能代替即時的援助、診斷或治療。你不必獨自面對，請讓專業的人幫助你。</p></div></aside>' +
       '<section class="csl-intro">' +
       "<div><div class=\"site-rule\"></div>" +
       "<h2>怎樣上這門課</h2>" +
-      "<p>先讀導論與聖經神學，再看歷史學派與倫理，然後才進入十個核心課題。危機處理與華人處境不是附錄：它們校正我們，免得把北美課本原封不動搬進華人堂會。</p>" +
-      "<p>每一講都有學習目標、教室講章、重點、金句、牧養應用、常見錯誤，以及「何時轉介」。實習反思題給神學生小組用。上方搜尋可找課題或經卷。已修讀的篇章會留下記號。</p>" +
+      "<p>建議先讀導論和聖經神學，再看輔導的歷史、學派和倫理，然後才進入十個常見的課題。危機處理和華人處境兩講也很重要，它們提醒我們留意身邊弟兄姊妹真實的處境，而不是把外國的教科書原封不動搬進華人教會。</p>" +
+      "<p>每一講都有學習目標、講解、重點、金句、牧養應用、常見錯誤，以及「何時轉介」。最後的反思題目，適合輔導小組或神學生一同討論。你可以用上方的搜尋找課題或經卷，讀過的篇章會留下記號。</p>" +
       "</div>" +
       '<aside class="csl-panel"><ol>' +
-      '<li><span class="csl-num">01</span><div><strong class="serif">聖經作裁判</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">學派、技巧與文化觀察都要站在聖經面前。有智慧就領受，有偏差就分辨。</p></div></li>' +
-      '<li><span class="csl-num">02</span><div><strong class="serif">兩極都拒絕</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">不把心理學當福音，也不反智地否認身體、腦與醫學。過靈性化與過醫療化都傷害羊。</p></div></li>' +
-      '<li><span class="csl-num">03</span><div><strong class="serif">帶回教會</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">輔導若使人離開講台、聖禮與肢體，就走歪了。靈魂關顧是門徒生活的一部分。</p></div></li>' +
+      '<li><span class="csl-num">01</span><div><strong class="serif">以聖經為根基</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">各種學派、技巧和文化觀察，都要放在聖經面前衡量。有智慧的，我們樂意學習；有偏差的，我們謹慎分辨。</p></div></li>' +
+      '<li><span class="csl-num">02</span><div><strong class="serif">看顧整全的人</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">心理學不能取代福音；但人有身體、有腦袋，也需要醫療。把一切都說成屬靈問題，或把一切都交給藥物，都會令受苦的人再受傷。</p></div></li>' +
+      '<li><span class="csl-num">03</span><div><strong class="serif">與教會同行</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">好的輔導會把人帶回神的話、主的桌子和弟兄姊妹當中。靈魂關顧，本來就是教會彼此相愛的一部分。</p></div></li>' +
       "</ol></aside></section>" +
       '<section class="csl-section-head" id="chapters">' +
       '<div class="site-eyebrow" style="color:#8a6d28">Nineteen lectures</div>' +
@@ -252,7 +252,7 @@
           "」：找到 " +
           list.length +
           " 講。</p>"
-        : '<p style="color:var(--muted);max-width:42rem;line-height:1.7">建議按序修讀。也可先進入你正在牧養的課題，再回頭補根基。核心課題不是一句話的靈修金句，每講都當一堂課來讀。</p>') +
+        : '<p style="color:var(--muted);max-width:42rem;line-height:1.7">建議按次序閱讀；如果你正在陪伴某一位弟兄姊妹，也可以先讀相關的課題，再回頭補讀根基。每一講都值得慢慢讀，帶著禱告，也帶著你所關心的人。</p>') +
       '<div class="csl-chips" id="csl-chips">' +
       chips +
       "</div></section>" +
@@ -261,7 +261,7 @@
       "</div>" +
       '<p class="csl-empty' +
       (list.length ? "" : " is-on") +
-      '">沒有符合的篇章。試試「羞恥」「抑鬱」「轉介」「亞當斯」或「面子」。</p>' +
+      '">沒有符合的篇章。試試「羞恥」、「抑鬱」、「轉介」、「亞當斯」或「面子」。</p>' +
       sister() +
       "</div></main>" +
       footer();
@@ -403,7 +403,7 @@
       ]);
 
     if (L.referWhen && L.referWhen.length) tocItems.push({ id: "refer", heading: "何時轉介" });
-    if (L.practicum && L.practicum.length) tocItems.push({ id: "practicum", heading: "實習反思" });
+    if (L.practicum && L.practicum.length) tocItems.push({ id: "practicum", heading: "反思與練習" });
 
     const goals =
       '<section class="csl-goals" id="goals"><h2>學習目標</h2><ul>' +
@@ -415,7 +415,7 @@
       "</ul></section>";
 
     const voice = L.voice
-      ? '<p class="csl-voice"><strong>教授提要。</strong> ' + rich(L.voice) + "</p>"
+      ? '<p class="csl-voice"><strong>寫在前面。</strong> ' + rich(L.voice) + "</p>"
       : "";
 
     const alertBox = L.alert
@@ -469,7 +469,7 @@
 
     const practicum =
       L.practicum && L.practicum.length
-        ? '<section class="csl-practicum" id="practicum"><h2>實習反思</h2><ol>' +
+        ? '<section class="csl-practicum" id="practicum"><h2>反思與練習</h2><ol>' +
           L.practicum.map(function (q) {
             return "<li>" + rich(q) + "</li>";
           }).join("") +
@@ -567,7 +567,7 @@
       }
       document.title = meta.title + "｜基督教輔導學";
       root.innerHTML =
-        '<main><div class="csl-wrap"><p class="csl-loading">正在展開第 ' +
+        '<main><div class="csl-wrap"><p class="csl-loading">正在載入第 ' +
         esc(meta.no) +
         " 講…</p></div></main>";
       loadLesson(meta.id)

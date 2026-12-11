@@ -4,7 +4,7 @@ window.FAITH_TOPICS.man = {
   title: "人論",
   titleEn: "Biblical Anthropology",
   color: "emerald",
-  verse: "「人算什麼，你竟顧念他？世人算什麼，你竟眷顧他？」",
+  verse: "「人算甚麼，你竟顧念他？世人算甚麼，你竟眷顧他？」",
   verseRef: "詩篇 8:4",
   sections: [
     {
@@ -528,7 +528,7 @@ window.FAITH_TOPICS.man = {
       feedback: "神的形象是指代表神的身分和責任，同時保持創造主與受造物之間的界線。"
     },
     {
-      question: "墮落使人失去的是什麼？",
+      question: "墮落使人失去的是甚麼？",
       options: ["人的理性", "靈命（因悖逆神）", "人的身體"],
       correct: 1,
       feedback: "始祖因悖逆神而喪失了靈命，並不是失去了人性或身體。"
@@ -558,7 +558,7 @@ window.FAITH_TOPICS.man = {
       feedback: "仍是身體，但是屬靈的、不朽的身體。"
     },
     {
-      question: "為什麼基督必須是真人？",
+      question: "為甚麼基督必須是真人？",
       options: ["方便我們模仿他的生活方式而已", "才能作我們的代表與體恤我們的大祭司", "因為神性不重要"],
       correct: 1,
       feedback: "希伯來書和福音派的基督論都相信：基督有完全的神性和人性，所以才能替人贖罪，並且作我們的中保。"

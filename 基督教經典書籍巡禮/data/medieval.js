@@ -123,7 +123,7 @@ window.CLASSICS_ESSAYS.medieval = {
     ],
     quotes: [
       { zh: "恩典並不廢除自然，而是成全自然。", orig: "Gratia non tollit naturam, sed perficit.", src: "Summa Theologiae I.1.8 ad 2" },
-      { zh: "對上帝，我們更能知道祂不是什麼，過於知道祂是什麼。", orig: "We cannot know what God is, but rather what He is not.", src: "Summa Theologiae I.3（論旨）" }
+      { zh: "對上帝，我們更能知道祂不是甚麼，過於知道祂是甚麼。", orig: "We cannot know what God is, but rather what He is not.", src: "Summa Theologiae I.3（論旨）" }
     ],
     forWhom: "神學生、護教者、對天主教對話有負擔的牧者。",
     tip: "使用可靠的選本（如 Timothy McDermott 或中文節譯），每題只讀一題，配上相關經文。",
@@ -165,7 +165,7 @@ window.CLASSICS_ESSAYS.medieval = {
       "需以福音的客觀應許平衡其內向性。"
     ],
     quotes: [
-      { zh: "在審判的日子，人不會問我們讀過什麼，而會問我們做過什麼。", orig: "On the day of judgment we shall not be asked what we have read, but what we have done.", src: "Imitation I.3" },
+      { zh: "在審判的日子，人不會問我們讀過甚麼，而會問我們做過甚麼。", orig: "On the day of judgment we shall not be asked what we have read, but what we have done.", src: "Imitation I.3" },
       { zh: "人若願意與基督一同作王，就必須先與基督一同受苦。", orig: "He who would reign with Christ must first suffer with Christ.", src: "Imitation II.12（大意）" },
       { zh: "我寧願感覺悔改，勝過知道定義悔改。", orig: "I would rather feel contrition than know how to define it.", src: "Imitation I.1" }
     ],
@@ -196,7 +196,7 @@ window.CLASSICS_ESSAYS.medieval = {
     caution: "煉獄作為死後潔淨的教義，新教本於聖經予以拒絕。聖母與聖徒代求的中世紀圖景亦需以基督為唯一中保來校正。"
   },
   "cloud-unknowing": {
-    why: "這部十四世紀英文小品教導：頭腦無法把神當作對象來掌握，愛卻可以在「不知之雲」中親近祂。它能醫治把神縮成概念的驕傲；若離開聖經，它也可能滑向「什麼都不說」的空無。必須帶著福音的燈走入這朵雲。",
+    why: "這部十四世紀英文小品教導：頭腦無法把神當作對象來掌握，愛卻可以在「不知之雲」中親近祂。它能醫治把神縮成概念的驕傲；若離開聖經，它也可能滑向「甚麼都不說」的空無。必須帶著福音的燈走入這朵雲。",
     intro: [
       "作者匿名，寫給一位年輕默觀者。他區分：對神的思辨是好的，但在禱告的高峰，人要放下對受造物的想像，以一顆「赤裸的愛的意向」刺入那隔在我們與神之間的雲。他並非反智，而是怕人愛自己的思想過於愛神。",
       "宗教改革與清教徒一般對神秘主義保持距離，因為許多人在「雲」裡把基督的中保擱在一邊。這擔心是對的。約翰福音一章說：從來沒有人看見神，只有父懷裡的獨生子將祂表明出來。因此，任何「超越思想」的禱告，若不是藉著道成肉身的基督，就不是基督教的禱告。",

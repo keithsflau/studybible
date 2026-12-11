@@ -122,7 +122,7 @@ window.CLASSICS_ESSAYS.early = {
     ],
     quotes: [
       { zh: "殉道者的血是教會的種子。", orig: "The blood of the martyrs is the seed of the Church. / Plures efficimur quotiens metimur a vobis; semen est sanguis Christianorum.", src: "Apologeticus 50" },
-      { zh: "雅典與耶路撒冷有什麼相干？", orig: "What indeed has Athens to do with Jerusalem?", src: "Prescription against Heretics 7（相關名句，讀護教時宜一併思想）" }
+      { zh: "雅典與耶路撒冷有甚麼相干？", orig: "What indeed has Athens to do with Jerusalem?", src: "Prescription against Heretics 7（相關名句，讀護教時宜一併思想）" }
     ],
     forWhom: "關心信仰與公共權力、逼迫與良心的讀者。",
     tip: "讀完《護教篇》後，可略讀其生平，好明白恩賜需要教會分辨。",

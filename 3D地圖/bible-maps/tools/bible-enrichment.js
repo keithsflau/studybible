@@ -128,7 +128,7 @@ module.exports = function ({ cam }) {
       ),
       storyboard: [
         S(1, "shechem", 640, { date: "公元前931年", zh: "示劍會議", en: "Shechem", nz: "王上12:1 羅波安往示劍，以色列眾人來立他為王。", ne: "1 Kgs 12:1 — All Israel assembled at Shechem for Rehoboam.", focus: ["judah", "israel_n"], commanders: [{ zh: "羅波安", en: "Rehoboam" }] }),
-        S(25, "shechem", 600, { date: "公元前931年", zh: "十支派叛變", en: "Rebellion", nz: "王上12:16 以色列人說：我們與大衛有什麼分兒？就叛變立耶羅波安。", ne: "1 Kgs 12:16 — Israel rebelled and made Jeroboam king.", focus: ["israel_n"], commanders: [{ zh: "耶羅波安", en: "Jeroboam" }] }),
+        S(25, "shechem", 600, { date: "公元前931年", zh: "十支派叛變", en: "Rebellion", nz: "王上12:16 以色列人說：我們與大衛有甚麼分兒？就叛變立耶羅波安。", ne: "1 Kgs 12:16 — Israel rebelled and made Jeroboam king.", focus: ["israel_n"], commanders: [{ zh: "耶羅波安", en: "Jeroboam" }] }),
         S(45, "jerusalem", 580, { date: "公元前931年", zh: "猶大留守", en: "Judah", nz: "王上12:20 只有猶大支派歸羅波安，以耶路撒冷為都。", ne: "1 Kgs 12:20 — Only Judah remained loyal to Rehoboam in Jerusalem.", focus: ["judah"] }),
         S(65, "tirzah", 560, { date: "分裂初期", zh: "得撒", en: "Tirzah", nz: "王上14:17 耶羅波安兒子死後，北國早期都城得撒。", ne: "1 Kgs 14:17 — Tirzah served as an early northern capital.", focus: ["israel_n"] }),
         S(80, "samaria", 560, { date: "約前880年", zh: "撒瑪利亞", en: "Samaria", nz: "王上16:24 暗利買撒瑪利亞山建城，作北國都城。", ne: "1 Kgs 16:24 — Omri built Samaria as Israel's capital.", focus: ["israel_n"] }),

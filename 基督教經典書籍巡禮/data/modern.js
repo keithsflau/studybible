@@ -5,7 +5,7 @@ window.CLASSICS_ESSAYS.modern = {
     intro: [
       "布萊茲·帕斯卡（1623–1662）在科學上極早熟，後於「火之夜」深刻歸向 Jansen 傳統中的奧古斯丁恩典觀，進入波爾羅亞爾的嚴謹敬虔。他計劃寫一部給懷疑者的護教，卻只留下分類不一的紙條，死後由親友編成 Pensées。因此讀它，是走進工地，不是走進完工的大教堂。",
       "最被誤引的，是所謂「人心有一個上帝形狀的真空」。帕斯卡確實寫過：人的一切不快樂來自無力安靜地獨自坐在房間裡；人也有對無限的飢渴，受造物填不滿。但那句工整的「God-shaped vacuum」是後人的概括。我們當用他真正的句子：人既不是野獸也不是天使；想當天使，往往做出野獸的事。賭注論證（wager）也常被簡化成投機——他的原意是：在無限的賭注上，理性至少不該假裝中立。",
-      "福音派讀帕斯卡，是為了向現代娛樂與冷嘲的心靈說話。他比許多厚書更懂我們為什麼滑手機。然後他指向耶穌：惟有這位同時是神、同時受苦的，能解釋我們的驕傲與絕望。把碎片當禱告讀，不要當可以引用卻從未讀過的招牌。"
+      "福音派讀帕斯卡，是為了向現代娛樂與冷嘲的心靈說話。他比許多厚書更懂我們為甚麼滑手機。然後他指向耶穌：惟有這位同時是神、同時受苦的，能解釋我們的驕傲與絕望。把碎片當禱告讀，不要當可以引用卻從未讀過的招牌。"
     ],
     highlights: [
       "人的尊嚴在於能思想；人的悲慘在於逃避思想。",
@@ -32,13 +32,13 @@ window.CLASSICS_ESSAYS.modern = {
     ],
     highlights: [
       "正統比異端更有想像力，因為它更大。",
-      "受造界的「為什麼偏偏是這樣」指向自由的創造主。",
+      "受造界的「為甚麼偏偏是這樣」指向自由的創造主。",
       "謙卑是理性健康的條件。",
       "悖論不是糊塗，往往是同時持守兩端真理的方式。",
       "護教可以歡喜，而不必油滑。"
     ],
     quotes: [
-      { zh: "瘋子不是失去理性的人；瘋子是除了理性以外什麼都失去的人。", orig: "The madman is not the man who has lost his reason. The madman is the man who has lost everything except his reason.", src: "Orthodoxy ch. 2" },
+      { zh: "瘋子不是失去理性的人；瘋子是除了理性以外甚麼都失去的人。", orig: "The madman is not the man who has lost his reason. The madman is the man who has lost everything except his reason.", src: "Orthodoxy ch. 2" },
       { zh: "天使能飛，因為他們把自己看得很輕。", orig: "Angels can fly because they can take themselves lightly.", src: "Orthodoxy ch. 7" }
     ],
     forWhom: "覺得信仰沉悶、或喜歡文學性護教的讀者。",
@@ -165,7 +165,7 @@ window.CLASSICS_ESSAYS.modern = {
     ],
     quotes: [
       { zh: "神等待我們以單純的追求來回應祂的追求。", orig: "The impulse to pursue God originates with God, but the outworking of that impulse is our following hard after Him.", src: "The Pursuit of God" },
-      { zh: "把神自己給我，否則我什麼都不要。", orig: "Give me God, or I die to all besides.", src: "陶恕靈修語氣之概括（見其論「只要神」）" }
+      { zh: "把神自己給我，否則我甚麼都不要。", orig: "Give me God, or I die to all besides.", src: "陶恕靈修語氣之概括（見其論「只要神」）" }
     ],
     forWhom: "事工忙碌、靈裡乾旱的福音派。",
     tip: "與巴刻《認識神》對讀：陶恕給飢渴，巴刻給食物的營養標示。"
@@ -257,7 +257,7 @@ window.CLASSICS_ESSAYS.modern = {
     tip: "一週一章，寫下一句屬性，配一句禱告。"
   },
   "stott-basic": {
-    why: "斯托得的《基督教信仰》（Basic Christianity）仍是最佳短篇福音書之一：基督是誰、祂做了什麼、人當如何回應。清晰、謙卑、沒有操縱，適合放進任何慕道者的手。",
+    why: "斯托得的《基督教信仰》（Basic Christianity）仍是最佳短篇福音書之一：基督是誰、祂做了甚麼、人當如何回應。清晰、謙卑、沒有操縱，適合放進任何慕道者的手。",
     intro: [
       "1958 年首版，此後不斷修訂。John Stott 從基督的自稱、品格與復活講起，再講罪、十架、決志與跟隨。他不把人逼進情緒角落，而把證據與呼召放在桌上。倫敦萬靈教會的牧養與學生工作，是這本書的背景：他曉得知識分子與普通人都可以被同一福音抓住。",
       "與《返璞歸真》相比，斯托得更直接講罪與贖罪，更少文學繞路。兩者可並用。限制是它畢竟是入門：教會、聖禮、社會倫理要往他其他著作走。",
@@ -334,7 +334,7 @@ window.CLASSICS_ESSAYS.modern = {
       "詩篇是合法的情緒語言。"
     ],
     quotes: [
-      { zh: "要學的第一課，就是必須向自己講道。你必須抓住自己，對自己說：『自我啊，你為什麼憂悶？』", orig: "Have you realized that most of your unhappiness in life is due to the fact that you are listening to yourself instead of talking to yourself?", src: "Spiritual Depression ch. 1" },
+      { zh: "要學的第一課，就是必須向自己講道。你必須抓住自己，對自己說：『自我啊，你為甚麼憂悶？』", orig: "Have you realized that most of your unhappiness in life is due to the fact that you are listening to yourself instead of talking to yourself?", src: "Spiritual Depression ch. 1" },
       { zh: "神的兒女啊，把你的眼睛從自己身上移開，仰望祂。", orig: "Look to Christ, and you will find rest.", src: "Spiritual Depression（一貫勸勉）" }
     ],
     forWhom: "灰心的信徒、輔導者、講道者。",

@@ -174,7 +174,7 @@ const TOPICS = [
       { slug: "law-christ", from: ["~耶穌基督是神"], nav: "第三律：唯一救法", motif: "beams" },
       { slug: "law-receive", from: ["~必須親自接受"], nav: "第四律：必須接受", motif: "door" },
       { slug: "after", from: ["~現在您已經接受"], nav: "接受之後", motif: "fountain" },
-      { slug: "next", from: ["~還有什麼"], nav: "還有什麼呢", motif: "path" }
+      { slug: "next", from: ["~還有甚麼"], nav: "還有甚麼呢", motif: "path" }
     ]
   },
   {

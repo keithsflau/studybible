@@ -80,7 +80,7 @@ window.CLASSICS_ESSAYS.puritan = {
     ],
     quotes: [
       { zh: "知足是一顆甜蜜的心，在神所量的任何景況中都能安放自己。", orig: "Contentment is a sweet temper of spirit, whereby a Christian carries himself in an equal poise in every condition.", src: "The Art of Divine Contentment" },
-      { zh: "我已經學會了，無論在什麼景況都可以知足。", orig: "I have learned, in whatsoever state I am, therewith to be content.", src: "腓立比書 4:11，本書經題" }
+      { zh: "我已經學會了，無論在甚麼景況都可以知足。", orig: "I have learned, in whatsoever state I am, therewith to be content.", src: "腓立比書 4:11，本書經題" }
     ],
     forWhom: "為金錢、婚姻、事奉比較而焦慮的人。",
     tip: "每讀一章，寫下一件你正在埋怨的事，把它改寫成一句交託。"
@@ -213,7 +213,7 @@ window.CLASSICS_ESSAYS.puritan = {
       { zh: "居下游的人，不怕再跌；心裏謙卑的，必得榮耀引導。", orig: "He that is down needs fear no fall, / He that is low, no pride; / He that is humble ever shall / Have God to be his guide.", src: "第二部，牧童之歌" }
     ],
     forWhom: "幾乎每一位基督徒：初信者作地圖，久信者作鏡子，孩童可讀插圖本，牧者可作教理教材。對文學過敏的人，仍當至少讀完第一部。",
-    tip: "建議讀完整的古典譯本或可靠白話譯本，不要只看電影。第一部可朗讀。每讀一站，寫下：我生命中的「這一站」叫什麼名字？務必把重擔脫落放在十字架，而不是放在「我今年更努力」。讀完第一部，再讀第二部與《豐盛的恩典》，班揚的心會完全打開。"
+    tip: "建議讀完整的古典譯本或可靠白話譯本，不要只看電影。第一部可朗讀。每讀一站，寫下：我生命中的「這一站」叫甚麼名字？務必把重擔脫落放在十字架，而不是放在「我今年更努力」。讀完第一部，再讀第二部與《豐盛的恩典》，班揚的心會完全打開。"
   },
   "bunyan-grace": {
     why: "《豐盛的恩典》是《天路歷程》的內心版。班揚不講「他」，只講「我」：被經文控告、被應許抓住、幾乎被絕望吞沒，又被基督釋放。若你覺得寓言隔一層，就讀這本屬靈自傳。",
@@ -336,7 +336,7 @@ window.CLASSICS_ESSAYS.puritan = {
     ],
     quotes: [
       { zh: "真宗教，大部分在於神聖的情操。", orig: "True religion, in great part, consists in holy affections.", src: "Religious Affections I" },
-      { zh: "沒有什麼比一種虛假的宗教經驗更糟，因為它代替了真實的。", orig: "It is no sign that affections are saving if they are very great, or cause great effects on the body.", src: "Religious Affections II（論不可靠標記）" }
+      { zh: "沒有甚麼比一種虛假的宗教經驗更糟，因為它代替了真實的。", orig: "It is no sign that affections are saving if they are very great, or cause great effects on the body.", src: "Religious Affections II（論不可靠標記）" }
     ],
     forWhom: "經歷復興、特會，或對「感覺與信心」困惑的人；牧者必修。",
     tip: "先讀可靠導讀或節選。重點記住：不可靠的標記與可靠的標記兩份清單。"

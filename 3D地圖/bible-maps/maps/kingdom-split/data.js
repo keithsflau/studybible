@@ -245,7 +245,7 @@ window.BATTLE_DATA = (function () {
           "dateLabel": "公元前931年",
           "title_zh": "十支派叛變",
           "title_en": "Rebellion",
-          "narration_zh": "王上12:16 以色列人說：我們與大衛有什麼分兒？就叛變立耶羅波安。",
+          "narration_zh": "王上12:16 以色列人說：我們與大衛有甚麼分兒？就叛變立耶羅波安。",
           "narration_en": "1 Kgs 12:16 — Israel rebelled and made Jeroboam king.",
           "focus": [
               "israel_n"

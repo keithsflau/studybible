@@ -15,8 +15,8 @@ window.CLASSICS_ESSAYS.contemporary = {
       "善惡最終不能混為一談。"
     ],
     quotes: [
-      { zh: "地獄裡沒有人是被搶去的；門是從裡面鎖上的。", orig: "There are only two kinds of people in the end: those who say to God, 'Thy will be done,' and those to whom God says, in the end, 'Thy will be done.'", src: "The Great Divorce（論兩種人；「門從裡面鎖上」為其相關名句精神）" },
-      { zh: "你不能把地獄的一點點帶進天堂，那一點點會把天堂變成地獄。", orig: "Nothing, not even the best and noblest, can go on as it now is.", src: "The Great Divorce" }
+      { zh: "到了最後，世上只有兩種人：一種人對神說：「願你的旨意成就」；另一種人，神最終對他說：「就照你的意思成就吧。」", orig: "There are only two kinds of people in the end: those who say to God, 'Thy will be done,' and those to whom God says, in the end, 'Thy will be done.'", src: "The Great Divorce, ch. 9" },
+      { zh: "沒有任何東西，即使是最美好、最高貴的，能夠照著現在的樣子繼續下去。", orig: "Nothing, not even the best and noblest, can go on as it now is.", src: "The Great Divorce" }
     ],
     forWhom: "在某件事上不肯悔改、或對天堂只有模糊美感的人。",
     tip: "當小說讀完，再用路加福音十六章與希伯來書九章二十七節校正。",
@@ -107,7 +107,7 @@ window.CLASSICS_ESSAYS.contemporary = {
     tip: "與《宗教情操》對讀，可防止把喜樂講成膚淺的高潮。"
   },
   "keller-reason": {
-    why: "凱勒在曼哈頓對懷疑者說話，《為什麼是耶穌》（The Reason for God）示範一種既聽得懂問題、又不讓出福音的護教：懷疑本身也需要被懷疑；十字架比道德主義與相對主義都大。",
+    why: "凱勒在曼哈頓對懷疑者說話，《為甚麼是耶穌》（The Reason for God）示範一種既聽得懂問題、又不讓出福音的護教：懷疑本身也需要被懷疑；十字架比道德主義與相對主義都大。",
     intro: [
       "2008 年，Timothy Keller 整理他在救贖主教會反覆面對的質問：受苦、地獄、科學、絕對真理、教會的惡行。他不先嘲諷發問者，卻也不把基督教縮成「對你有幫助」。後半從福音積極講：罪是扭曲的愛，十架是神的自我代替，復活是歷史中的爆炸。",
       "凱勒後來在一些文化與合作議題上引發福音派內部爭論。巡禮收錄此書，是因它作為護教入門的品質：文體禮貌，論證認真，中心仍是稱義與恩典。讀者當學其方法，不必把作者後來的每一個判斷都當成無誤的規範。任何當代作者都仍在路上。",

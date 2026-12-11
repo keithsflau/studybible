@@ -69,7 +69,7 @@ window.CLASSICS_ESSAYS.awakening = {
     intro: [
       "1797 年出版的 A Practical View，對上流社會的「名義基督徒」提出控訴：他們有道德外表，卻沒有福音的內心；他們怕熱心，勝過怕不信。威伯福斯把教義（墮落、救贖、成聖）講得優雅而鋒利，然後指向當時最大的結構性罪惡之一——人口販賣。",
       "這不是「社會福音」取代十字架。恰恰相反：他認為若十字架是真的，人就不能把鄰舍當貨物。克拉朋聯盟的朋友們在廢奴、宣教與改革風俗上多方努力，成為福音派公共參與的典範。當然，他們仍是帝國時代的人，並非今日一切正義議題的現成答案。原則是：稱義的人必尋求公義。",
-      "對只把信仰當成內心安慰、對他人痛苦無感的教會，這本書仍會使人坐立難安。讀它，然後問：我這個世代被視為「正常」、卻被天堂視為販賣的，是什麼？"
+      "對只把信仰當成內心安慰、對他人痛苦無感的教會，這本書仍會使人坐立難安。讀它，然後問：我這個世代被視為「正常」、卻被天堂視為販賣的，是甚麼？"
     ],
     highlights: [
       "名義基督教是一種自我安慰的不信。",
@@ -121,7 +121,7 @@ window.CLASSICS_ESSAYS.awakening = {
       "傳記當引向敬拜神，而非崇拜宣教士。"
     ],
     quotes: [
-      { zh: "將來的報償何等大，現在的苦楚就不算什麼。", orig: "The future is a whole eternity of joy; the present is but a moment of hardship.", src: "賈德森書信精神" },
+      { zh: "將來的報償何等大，現在的苦楚就不算甚麼。", orig: "The future is a whole eternity of joy; the present is but a moment of hardship.", src: "賈德森書信精神" },
       { zh: "要向緬甸人忠心，直到有教會、有聖經。", orig: "I will not leave Burma, until the Bible is in that language and the church is planted.", src: "其志向的歷史概括" }
     ],
     forWhom: "宣教士、候補宣教士、差遣教會。",

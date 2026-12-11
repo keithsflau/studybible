@@ -307,7 +307,7 @@ export const generalEpistles = [
   {
     slug: '約翰三書', title: '約翰三書', english: '3 John', greek: 'Ἰωάννου Γʹ', chapters: 1, category: '一般書信',
     desc: '真理、款待與榜樣', hubBlurb: '稱讚該猶熱心款待；責備丢特腓；推薦底米丟——教會領袖的品格縮影。',
-    intro: '約翰寫給親愛的該猶，稱讚他<strong>按真理而行、熱心款待</strong>弟兄， contrast 丢特腓的驕傲與不容，並推薦底米丟為好榜樣。全卷是教會生活與領袖品格的實例教材。',
+    intro: '約翰寫給親愛的該猶，稱讚他<strong>按真理而行、熱心款待</strong>弟兄，，對比丢特腓的驕傲與不容，並推薦底米丟為好榜樣。全卷是教會生活與領袖品格的實例教材。',
     links: [
       { href: '約翰二書/index.html', label: '約翰二書' },
       { href: '約翰一書/index.html', label: '約翰一書' },

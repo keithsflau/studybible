@@ -270,7 +270,7 @@ export const wisdom = [
       { title: '5. 附錄（30–31 章）', items: [
         '<strong>30 章：</strong>亞古珥的數字詩與謙卑求學；「兩樣我求你…虛假和謊言」。',
         '<strong>31:1–9 章：</strong>利慕伊勒母親教訓：君王不可因酒敗事，為窮人伸冤。',
-        '<strong>31:10–31：</strong>賢德婦人 acrostic 詩；敬畏耶和華的婦女必得稱讚。',
+        '<strong>31:10–31：</strong>賢德婦人字母詩詩；敬畏耶和華的婦女必得稱讚。',
       ]},
     ],
     analysis: [

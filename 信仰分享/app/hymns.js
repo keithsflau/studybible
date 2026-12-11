@@ -150,7 +150,7 @@
 
     const notes = [
       `模組：${mod.title}（${mod.titleEn}）`,
-      `經文錨點：${mod.verse}「${mod.verseText}」`,
+      `核心經文：${mod.verse}「${mod.verseText}」`,
       `語氣：${toneLabel(tone)}　語體：${spoken ? "粵語口語" : "書面語"}`,
       `這是教材用的詩歌草稿，不是正典，不能取代聖經與教會已有的聖詩。請用聖經核對神學，再決定是否用於聚會。`
     ].join("\n");

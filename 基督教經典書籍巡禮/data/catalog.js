@@ -208,7 +208,7 @@ window.CLASSICS_BOOKS = [
 
   /* ——— 07 當代 ——— */
   { id: "lewis-divorce", chapter: "contemporary", n: 89, titleZh: "大離婚", titleOrig: "The Great Divorce", author: "C. S. 路易士", year: "1945", era: "文學護教", lang: "英文", isbn: "9780060652951", cover: "covers/lewis-divorce.jpg", blurb: "從灰色城到高山的巴士：地獄是把自己關在裡面的選擇。寓言，非死後地理學。" },
-  { id: "packer-evangelism", chapter: "contemporary", n: 90, titleZh: "傳福音與神的主權", titleOrig: "Evangelism and the Sovereignty of God", author: "巴刻", year: "1961", era: "當代福音派", lang: "英文", isbn: "9780830834112", cover: "covers/packer-evangelism.jpg", blurb: "神的主權不是傳福音的剎車，乃是引擎與安慰。" },
+  { id: "packer-evangelism", chapter: "contemporary", n: 90, titleZh: "傳福音與神的主權", titleOrig: "Evangelism and the Sovereignty of God", author: "巴刻", year: "1961", era: "當代福音派", lang: "英文", isbn: "9780830834112", cover: "covers/packer-evangelism.jpg", blurb: "神的主權不會攔阻傳福音，反而是傳福音的動力和安慰。" },
   { id: "henry-uneasy", chapter: "contemporary", n: 91, titleZh: "現代基要主義不安的良心", titleOrig: "The Uneasy Conscience of Modern Fundamentalism", author: "卡爾·亨利", year: "1947", era: "新福音派", lang: "英文", isbn: "9780802806611", cover: "covers/henry-uneasy.jpg", blurb: "持守聖經權威，同時走出文化孤立：福音也關乎鄰舍與公共生活。" },
   { id: "newbigin-pluralist", chapter: "contemporary", n: 92, titleZh: "多元社會中的福音", titleOrig: "The Gospel in a Pluralist Society", author: "萊斯利·紐比真", year: "1989", era: "宣教學", lang: "英文", isbn: "9780802804266", cover: "covers/newbigin-pluralist.jpg", blurb: "西方本身已成宣教工場。信心不是私人偏好，乃是對真理的委身。" },
   { id: "piper-desiring", chapter: "contemporary", n: 93, titleZh: "渴慕神", titleOrig: "Desiring God", author: "約翰·派博", year: "1986", era: "當代改革宗福音派", lang: "英文", isbn: "9781601423108", cover: "covers/piper-desiring.jpg", blurb: "基督教享樂主義：神在我們以祂為樂之時最被榮耀。" },

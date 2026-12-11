@@ -169,7 +169,7 @@ window.CLASSICS_ESSAYS.early = {
       { zh: "聖靈與聖父、聖子在凡事上聯合，不可分開。", orig: "The Holy Spirit is inseparable from the Father and the Son.", src: "On the Holy Spirit 16" }
     ],
     forWhom: "教會要教導三一論、或對聖靈恩賜有爭論時的必修背景。",
-    tip: "讀時打開馬太福音二十八章十九節與哥林多後書十三章十四節，看敬拜公式如何成為教義骨架。"
+    tip: "讀時打開馬太福音二十八章十九節與哥林多後書十三章十四節，看敬拜中的三一公式怎樣成為教義的根基。"
   },
   "gregory-nazianzus-orations": {
     why: "納西盎的貴格利被稱為「神學家」，因為他把三一奧秘講得既敬畏又清晰。五篇《神學演講》警告兩種驕傲：一種用邏輯把神說盡，一種懶到連聖經已經說的也不說。這是講道神學的高峰。",

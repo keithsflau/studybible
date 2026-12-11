@@ -45,11 +45,11 @@ window.FAITH_TOPICS.christ = {
         },
         {
           type: "research",
-          title: "工程師：本主題的敘事順序建議",
+          title: "怎樣讀這一課",
           points: [
-            "先舊約應許軌跡（titles），再先存的道（logos），再成肉身與兩性，再神國，再新出埃及（十架），再代贖機制，再復活升天，再再臨。",
-            "不要把迦克墩四不寫成第一屏——它是籬笆。水源是約翰、腓立比、希伯來書與以賽亞 53。",
-            "路 9:31 的 ἔξοδος 是本教材基督論的樞紐詞：十架是新的出埃及，不是道德悲劇。"
+            "我們會先看舊約怎樣一步一步應許這一位，然後看太初就有的道，再看祂成為肉身、神人二性、神的國、十字架這新的出埃及、代贖的意義，最後是復活、升天和再來。",
+            "迦克墩信經的「四不」很重要，但它像一道籬笆，保護我們不走錯路；真正的泉源是約翰福音、腓立比書、希伯來書和以賽亞書五十三章。",
+            "路加福音 9:31 的 ἔξοδος（「去世」，原文就是「出埃及」）是這一課的關鍵字：十字架是新的出埃及，是神救贖的大作為，而不是一場道德悲劇。"
           ]
         }
       ]
@@ -317,7 +317,7 @@ window.FAITH_TOPICS.christ = {
         },
         {
           type: "research",
-          title: "新出埃及的正典線索（給工程師作主題標籤）",
+          title: "新的出埃及：貫穿全本聖經的線索",
           points: [
             "逾越：林前 5:7「我們逾越節的羔羊基督已經被殺獻祭了。」約翰的時間線把耶穌的死連於逾越。",
             "羔羊：出 12 的血塗在門框；約 1:29「看哪，神的羔羊，除去世人罪孽的。」",
@@ -334,8 +334,8 @@ window.FAITH_TOPICS.christ = {
         },
         {
           type: "callout",
-          title: "為什麼這條線必須寫進產品",
-          body: "若工程師只做「神人兩性＋代贖詞彙」，使用者會以為基督論是信經填空。加上新出埃及，整本舊約被點亮：逾越、曠野、會幕、被擄歸回，都指向這一場「出去」。"
+          title: "為甚麼要留意這條線索",
+          body: "如果我們只學「神人二性」和幾個代贖的詞彙，很容易以為基督論只是背誦信經。一旦看見新的出埃及這條線，整本舊約就亮起來了：逾越節、曠野、會幕、被擄歸回，都指向主耶穌在耶路撒冷要完成的那一次「出去」。"
         }
       ]
     },
@@ -529,7 +529,7 @@ window.FAITH_TOPICS.christ = {
     { lang: "el", lemma: "μονογενής", translit: "monogenēs", pos: "形容詞", gloss: "獨生的、獨一無二的", refs: "約 1:14, 18", research: "獨特兒子的身分，不是時間上的被造。", explanation: "我們是被收的兒女；祂是永恆的子。" },
     { lang: "el", lemma: "σάρξ", translit: "sarx", pos: "名詞", gloss: "肉身", refs: "約 1:14；約壹 4:2", research: "成肉身的試驗詞。", explanation: "幻影說過不了這一關。" },
     { lang: "el", lemma: "κενόω", translit: "kenoō", pos: "動詞", gloss: "虛己、倒空", refs: "腓 2:7", research: "取奴僕形像，不是失去神性。", explanation: "神不能停止為神。" },
-    { lang: "el", lemma: "ἔξοδος", translit: "exodos", pos: "名詞", gloss: "出埃及、去世", refs: "路 9:31", research: "十架被命名為新的出埃及。", explanation: "這是本教材基督論的樞紐。" },
+    { lang: "el", lemma: "ἔξοδος", translit: "exodos", pos: "名詞", gloss: "出埃及、去世", refs: "路 9:31", research: "十架被命名為新的出埃及。", explanation: "這是理解基督論的關鍵。" },
     { lang: "el", lemma: "λύτρον", translit: "lytron", pos: "名詞", gloss: "贖價", refs: "可 10:45", research: "奴僕被贖的代價；ἀντί 表示代替。", explanation: "人是被買回來的。" },
     { lang: "el", lemma: "ἱλαστήριον", translit: "hilastērion", pos: "名詞", gloss: "挽回祭／施恩座", refs: "羅 3:25；來 9:5", research: "公義與慈愛的交會點。", explanation: "父設立子，不是子強迫父。" },
     { lang: "el", lemma: "βασιλεία", translit: "basileia", pos: "名詞", gloss: "國度、王權", refs: "可 1:15", research: "神的統治；已然未然。", explanation: "國度離不開這位王。" },

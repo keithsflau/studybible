@@ -371,7 +371,7 @@
         <div class="site-hero-inner">
           <div class="site-eyebrow">Faith Sharing</div>
           <h1>信仰分享<em>原文 · 研究 · 解釋</em></h1>
-          <p class="site-hero-lead">以「人論」為內容深度與模板：原文、詳細研究、解釋；並按正典敘事走聖經神學——從應許到應驗、從出埃及到新出埃及。按聖經與福音派認信整理六大教義。遇有不同理解，分開對照，不強行合併。</p>
+          <p class="site-hero-lead">六個基要的信仰課題：神、聖經、基督、聖靈、教會和人。每一課都從原文出發，仔細研究，再作解釋應用；也沿著聖經的大故事，從應許看到應驗，從出埃及看到主耶穌所成就的新出埃及。信徒之間有不同理解的地方，我們會分開說明，不勉強合併。</p>
         </div>
       </section>
       <div class="faith-fade max-w-6xl mx-auto px-4 py-8 space-y-10">

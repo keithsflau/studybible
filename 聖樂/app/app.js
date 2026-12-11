@@ -195,7 +195,7 @@
       return (
         '<section class="smc-player is-empty" aria-labelledby="smc-player-title">' +
         '<h3 id="smc-player-title">樂曲錄音</h3>' +
-        "<p>暫無合法錄音。本教室只連線公開領域或創用 CC 可重用的檔案，不轉載受版權保護的商業專輯。</p></section>"
+        "<p>暫時沒有合法的錄音。本課程只連結公開領域或創用 CC 可重用的檔案，不會轉載受版權保護的商業錄音。</p></section>"
       );
     }
     const label = "《" + (meta.titleZh || a.title || "聖詩") + "》";
@@ -414,7 +414,7 @@
       '<div class="smc-hero-stats">' +
       "<div><strong>10</strong><span>個教學篇章</span></div>" +
       "<div><strong>30</strong><span>首聖詩精選課</span></div>" +
-      "<div><strong>1</strong><span>條以聖道為中心的敬拜路</span></div>" +
+      "<div><strong>1</strong><span>條以神的話為中心的敬拜路</span></div>" +
       "</div></div></section>" +
       '<main><div class="smc-wrap">' +
       (featured
@@ -422,7 +422,7 @@
           esc(featured.id) +
           '">' +
           '<div class="smc-featured-media">' +
-          '<span class="smc-featured-badge">本教室入門聖詩</span>' +
+          '<span class="smc-featured-badge">從這首詩歌開始</span>' +
           '<img src="' +
           esc(cat.featuredImage) +
           '" alt="《奇異恩典》" onerror="this.style.opacity=.2">' +
@@ -431,21 +431,21 @@
           '<div class="site-eyebrow" style="color:#8a6d28">Featured · John Newton</div>' +
           "<h2>《奇異恩典》</h2>" +
           '<p class="latin">Amazing Grace, How Sweet the Sound</p>' +
-          "<p>1779 年，販奴船長悔改後寫下這首敘事聖詩。它不是情緒高潮的背景音樂，而是一個被恩典追上的人，用會眾能唱的普通格律，把提摩太前書一章十五節唱出來。</p>" +
-          "<p>本教室以它為門檻：先承認我們需要恩典，再學習怎樣讓音樂服事聖道，而不是壓過聖道。課內可讀牛頓六節全文（中英對照），並可播放公開領域的軍樂團錄音。</p>" +
+          "<p>1779 年，一位曾經販賣奴隸的船長悔改信主後，寫下這首見證的詩歌。它不是推高情緒的背景音樂，而是一個被恩典尋回的人，用會眾都能唱的簡單格律，唱出提摩太前書 1:15 的真理。</p>" +
+          "<p>我們就從這首詩歌開始：先承認自己需要恩典，再學習怎樣讓音樂服事神的話，而不是蓋過神的話。課內可以閱讀牛頓所寫的六節全文（中英對照），也可以播放公開領域的軍樂團錄音。</p>" +
           '<span class="site-cta">進入這首精選課 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>' +
           "</div></a>"
         : "") +
       '<section class="smc-intro">' +
       '<div><div class="site-rule"></div>' +
-      "<h2>怎樣走這間聖樂教室</h2>" +
-      "<p>聖樂不是點綴崇拜的裝飾，也不是屬靈氣氛的技術。敬拜是受造之物對啟示的回應：神先說話，我們才歌唱。歌詞必須合乎聖經；旋律、和聲與編曲都是僕人，不是主人。</p>" +
-      "<p>你可以先讀導論與聖經中的聖樂，再走歷史巡禮，然後用三十首精選課操練「怎樣帶會眾唱」。敬拜策劃與評鑑標準，是給詩班、敬拜隊與牧者的實習課。上方搜尋可找曲名、作者、神學主題或場合。</p>" +
+      "<h2>怎樣使用這個聖樂課程</h2>" +
+      "<p>聖樂不是點綴崇拜的裝飾，也不是營造屬靈氣氛的技巧。敬拜是我們對神啟示的回應：神先說話，我們才歌唱。歌詞必須合乎聖經；旋律、和聲和編曲，都是為歌詞服務的。</p>" +
+      "<p>你可以先讀導論和聖經中的聖樂，再看看教會歷史中的聖詩，然後透過三十首精選聖詩，學習「怎樣帶領會眾歌唱」。敬拜策劃和評估標準兩章，是特別為詩班、敬拜隊和牧者預備的。你也可以用上方的搜尋，找曲名、作者、神學主題或使用場合。</p>" +
       "</div>" +
       '<aside class="smc-panel"><ol>' +
-      '<li><span class="smc-num">01</span><div><strong class="serif">聖經作裁判</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">一首詩能不能進主日，不先問好不好聽，而先問它有沒有把基督的道理唱對。</p></div></li>' +
-      '<li><span class="smc-num">02</span><div><strong class="serif">會眾歌唱優先</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">詩班與樂隊是教師與僕人。若會眾唱不上去，再華麗的編曲也偏離了聖樂的職分。</p></div></li>' +
-      '<li><span class="smc-num">03</span><div><strong class="serif">謹慎娛樂化</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">情感應當健康：可以哀傷、可以歡騰，卻不要把敬拜變成表演者的秀場。</p></div></li>' +
+      '<li><span class="smc-num">01</span><div><strong class="serif">以聖經為準則</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">一首詩歌是否適合在主日使用，不是先問好不好聽，而是先問它有沒有把基督的真理唱對。</p></div></li>' +
+      '<li><span class="smc-num">02</span><div><strong class="serif">讓會眾一同歌唱</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">詩班和樂隊是帶領會眾的僕人。如果會眾唱不上去，再華麗的編曲也偏離了聖樂的本分。</p></div></li>' +
+      '<li><span class="smc-num">03</span><div><strong class="serif">小心娛樂化</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">情感應當健康：可以哀傷，也可以歡騰，但不要把敬拜變成表演者的舞台。</p></div></li>' +
       "</ol></aside></section>" +
       '<section class="smc-section-head" id="chapters">' +
       '<div class="site-eyebrow" style="color:#8a6d28">Ten chapters</div>' +
@@ -622,7 +622,7 @@
   function renderChapterLoading(ch) {
     document.title = (ch ? ch.title : "載入中") + "｜聖樂";
     root.innerHTML =
-      '<main><div class="smc-wrap"><p class="smc-loading">正在展開這一章的教室講章…</p></div></main>';
+      '<main><div class="smc-wrap"><p class="smc-loading">正在載入這一章…</p></div></main>';
   }
 
   function renderChapter(ch, lesson) {
@@ -665,7 +665,7 @@
       (e.lead ? "<p>" + e.lead + "</p>" : "") +
       sections +
       (ch.id === "hymns"
-        ? "<h2>三十首課表</h2><p>以下按神學主題排列。點進去可見作者、全部歌詞、場合與帶領提示。</p>"
+        ? "<h2>三十首精選聖詩</h2><p>以下按神學主題排列。點進去可以看見作者、全部歌詞、適用場合和帶領提示。</p>"
         : "") +
       "</article>" +
       (ch.id === "hymns" || related.length
@@ -680,7 +680,7 @@
   function renderHymnLoading(meta) {
     document.title = (meta ? meta.titleZh : "載入中") + "｜聖樂";
     root.innerHTML =
-      '<main><div class="smc-wrap"><p class="smc-loading">正在展開這首聖詩的教室講章…</p></div></main>';
+      '<main><div class="smc-wrap"><p class="smc-loading">正在載入這首聖詩…</p></div></main>';
   }
 
   function linesHtml(lines) {

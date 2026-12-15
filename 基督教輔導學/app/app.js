@@ -178,10 +178,14 @@
     const readCount = chapters().filter(function (c) {
       return isRead(c.id);
     }).length;
+    const totalCount = chapters().length;
+    const topicsCount = chapters().filter(function (c) {
+      return c.group === "topics";
+    }).length;
 
     document.title = "基督教輔導學｜聖經研讀";
 
-    const chips = ['<button type="button" class="csl-chip' + (!g ? " is-on" : "") + '" data-group="">全部十九講</button>']
+    const chips = ['<button type="button" class="csl-chip' + (!g ? " is-on" : "") + '" data-group="">全部二十二講</button>']
       .concat(
         (cat.groups || []).map(function (group) {
           return (
@@ -221,8 +225,12 @@
       esc(cat.verse.ref) +
       "</cite></blockquote>" +
       '<div class="csl-hero-stats">' +
-      "<div><strong>19</strong><span>講課文</span></div>" +
-      "<div><strong>10</strong><span>個核心課題</span></div>" +
+      "<div><strong>" +
+      totalCount +
+      "</strong><span>講課文</span></div>" +
+      "<div><strong>" +
+      topicsCount +
+      "</strong><span>個核心課題</span></div>" +
       "<div><strong>" +
       readCount +
       "</strong><span>講已讀</span></div>" +
@@ -235,7 +243,7 @@
       '<section class="csl-intro">' +
       "<div><div class=\"site-rule\"></div>" +
       "<h2>怎樣上這門課</h2>" +
-      "<p>建議先讀導論和聖經神學，再看輔導的歷史、學派和倫理，然後才進入十個常見的課題。危機處理和華人處境兩講也很重要，它們提醒我們留意身邊弟兄姊妹真實的處境，而不是把外國的教科書原封不動搬進華人教會。</p>" +
+      "<p>建議先讀導論和聖經神學，再看輔導的歷史、學派和倫理，然後才進入十三個常見的課題。危機處理和華人處境兩講也很重要，它們提醒我們留意身邊弟兄姊妹真實的處境，而不是把外國的教科書原封不動搬進華人教會。</p>" +
       "<p>每一講都有學習目標、講解、重點、金句、牧養應用、常見錯誤，以及「何時轉介」。最後的反思題目，適合輔導小組或神學生一同討論。你可以用上方的搜尋找課題或經卷，讀過的篇章會留下記號。</p>" +
       "</div>" +
       '<aside class="csl-panel"><ol>' +
@@ -244,8 +252,8 @@
       '<li><span class="csl-num">03</span><div><strong class="serif">與教會同行</strong><p style="margin:.25rem 0 0;color:var(--muted);line-height:1.65">好的輔導會把人帶回神的話、主的桌子和弟兄姊妹當中。靈魂關顧，本來就是教會彼此相愛的一部分。</p></div></li>' +
       "</ol></aside></section>" +
       '<section class="csl-section-head" id="chapters">' +
-      '<div class="site-eyebrow" style="color:#8a6d28">Nineteen lectures</div>' +
-      " <h2>十九講課程</h2>" +
+      '<div class="site-eyebrow" style="color:#8a6d28">Twenty-two lectures</div>' +
+      " <h2>二十二講課程</h2>" +
       (q
         ? '<p style="color:var(--muted);max-width:40rem;line-height:1.7">搜尋「' +
           esc(q) +

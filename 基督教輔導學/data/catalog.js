@@ -21,7 +21,7 @@ window.COUNSELING_CATALOG = {
   featuredId: "intro",
   groups: [
     { id: "foundations", title: "根基篇（五講）", titleEn: "Foundations" },
-    { id: "topics", title: "常見課題（十講）", titleEn: "Core Issues" },
+    { id: "topics", title: "常見課題（十三講）", titleEn: "Core Issues" },
     { id: "context", title: "處境、危機與練習", titleEn: "Context & Practicum" }
   ],
   chapters: [
@@ -125,8 +125,19 @@ window.COUNSELING_CATALOG = {
       tone: "linear-gradient(135deg,#4c1d12,#b45309)"
     },
     {
-      id: "marriage",
+      id: "premarital",
       no: "10",
+      group: "topics",
+      title: "婚前輔導",
+      titleEn: "Premarital Counseling",
+      era: "走進盟約之前的誠實預備",
+      blurb: "婚前輔導不是婚禮籌備。陪伴準夫婦在神面前省察信仰與同負一軛、原生家庭與姻親界線、金錢債務、婚前聖潔與衝突習慣，並辨識何時應建議暫緩婚期。",
+      keywords: "婚前輔導 拍拖 戀愛 盟約 同負一軛 姻親 聘禮 理財 界線 婚禮",
+      tone: "linear-gradient(135deg,#3f2a1a,#7c2d52)"
+    },
+    {
+      id: "marriage",
+      no: "11",
       group: "topics",
       title: "婚姻與衝突",
       titleEn: "Marriage & Conflict",
@@ -136,8 +147,30 @@ window.COUNSELING_CATALOG = {
       tone: "linear-gradient(135deg,#4c1d3a,#7c2d52)"
     },
     {
+      id: "divorce",
+      no: "12",
+      group: "topics",
+      title: "離婚與再婚",
+      titleEn: "Divorce & Remarriage",
+      era: "盟約破裂中的真理、保護與醫治",
+      blurb: "借鏡陳若愚主編《離婚與再婚：基督徒的觀點》中先知、君王、祭司三個角度：細讀聖經盟約與例外條款、認識香港法例與教會治理的分際、陪伴離異者走過劇痛期與復建期並保護孩子，以及審慎牧養再婚與重組家庭。",
+      keywords: "離婚 再婚 陳若愚 先知 君王 祭司 休妻 分居 劇痛期 復建期 單親 繼親 重組家庭 撫養 太19 林前7",
+      tone: "linear-gradient(135deg,#3b1f2a,#4a5568)"
+    },
+    {
+      id: "family-counseling",
+      no: "13",
+      group: "topics",
+      title: "家庭輔導",
+      titleEn: "Family Counseling",
+      era: "陪伴一家人在主面前同行",
+      blurb: "怎樣約見一家人同席會談而不變成批鬥？何時為了安全必須分開見面？牧養姻親同住、手足偏心與比較、長期照顧患病長輩的疲乏，以及家族傷痕中的復和。",
+      keywords: "家庭輔導 同席會談 姻親 婆媳 手足 偏心 照顧者 長者 復和 家暴",
+      tone: "linear-gradient(135deg,#1e3a4c,#3f2a1a)"
+    },
+    {
       id: "family",
-      no: "11",
+      no: "14",
       group: "topics",
       title: "父母與子女／家庭系統",
       titleEn: "Parents, Children & Family",
@@ -148,7 +181,7 @@ window.COUNSELING_CATALOG = {
     },
     {
       id: "grief",
-      no: "12",
+      no: "15",
       group: "topics",
       title: "喪親與苦難神義",
       titleEn: "Grief & Theodicy",
@@ -159,7 +192,7 @@ window.COUNSELING_CATALOG = {
     },
     {
       id: "addiction",
-      no: "13",
+      no: "16",
       group: "topics",
       title: "成癮",
       titleEn: "Addiction",
@@ -170,7 +203,7 @@ window.COUNSELING_CATALOG = {
     },
     {
       id: "sexuality",
-      no: "14",
+      no: "17",
       group: "topics",
       title: "性與單身／純潔",
       titleEn: "Sexuality & Singleness",
@@ -181,7 +214,7 @@ window.COUNSELING_CATALOG = {
     },
     {
       id: "church-harm",
-      no: "15",
+      no: "18",
       group: "topics",
       title: "教會傷害與權柄誤用",
       titleEn: "Church Hurt & Misused Authority",
@@ -192,7 +225,7 @@ window.COUNSELING_CATALOG = {
     },
     {
       id: "crisis",
-      no: "16",
+      no: "19",
       group: "context",
       title: "危機處理教學",
       titleEn: "Crisis: Principles & Referral",
@@ -203,7 +236,7 @@ window.COUNSELING_CATALOG = {
     },
     {
       id: "chinese",
-      no: "17",
+      no: "20",
       group: "context",
       title: "華人教會處境",
       titleEn: "The Chinese Church Context",
@@ -214,18 +247,18 @@ window.COUNSELING_CATALOG = {
     },
     {
       id: "reading",
-      no: "18",
+      no: "21",
       group: "context",
       title: "金句與閱讀",
       titleEn: "Scripture & Reading List",
       era: "先讀經，再讀書",
       blurb: "輔導中常用的經文索引，以及推介閱讀：亞當斯、鮑力生、區普、韋約翰等；對某些作者則需要小心分辨。",
-      keywords: "金句 閱讀 亞當斯 鮑力生 區普 韋約翰 克拉布 書單",
+      keywords: "金句 閱讀 亞當斯 鮑力生 區普 韋約翰 克拉布 陳若愚 書單",
       tone: "linear-gradient(135deg,#1e293b,#8a5a2b)"
     },
     {
       id: "practicum",
-      no: "19",
+      no: "22",
       group: "context",
       title: "反思與練習",
       titleEn: "Practicum & Seminar Questions",
